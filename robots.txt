@@ -1,0 +1,16 @@
+# 作品や文章をAIの学習材料に使う巡回はおことわりする。
+# 検索・回答用の巡回（OAI-SearchBot、ChatGPT-User、Claude-SearchBot、PerplexityBot など）は、
+# AIの検索から見つけてもらうため、下の「*」のグループで受け入れる。
+# このファイルは emko.work 全体（/nejihachi/ なども含む）に効く。
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
+User-agent: *
+Allow: /
