@@ -1,0 +1,12 @@
+# 公開しないファイル（Workers の静的配信の対象外にする）
+.git
+.github
+.wrangler
+node_modules
+wrangler.jsonc
+.assetsignore
+.nojekyll
+CNAME
+README.md
+# 古い写し。本物は mai-san447/hanasaku-career（emko.work/hanasaku-career/ はそちらの Worker が配る）
+hanasaku-career
