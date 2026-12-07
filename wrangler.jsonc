@@ -1,0 +1,23 @@
+// emko.work を Cloudflare Workers の静的配信で公開する設定。
+// GitHub の main にマージすると、Workers Builds（GitHub 連携）が自動で公開する。
+{
+  "name": "emko-work",
+  "compatibility_date": "2026-12-01",
+  // スクリプトは持たず、リポジトリ直下のファイルをそのまま配る。
+  // 配らないファイルは .assetsignore に書く。
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "none"
+  },
+  // workers.dev の仮の住所で、切り替え前に表示を確かめる。
+  "workers_dev": true,
+  // custom_domain ではなく route にしている理由：
+  // route は DNS レコードがプロキシ（オレンジの雲）のときだけ効く。
+  // そのため、公開してもすぐには本番が切り替わらず、
+  // 「雲をオレンジにする＝切り替え」「灰色に戻す＝GitHub Pages に戻す」と、すぐ戻せる。
+  // /nejihachi/ と /hanasaku-career/ は、それぞれのリポジトリの Worker が
+  // もっと細かい route（emko.work/nejihachi* など）で受け持つ。細かいほうが優先される。
+  "routes": [
+    { "pattern": "emko.work/*", "zone_name": "emko.work" }
+  ]
+}
