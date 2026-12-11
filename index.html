@@ -683,6 +683,19 @@
         .hero-action-primary { background: var(--ink); color: #fff; border-color: var(--ink); }
         .hero-action:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(92, 62, 40, .14); }
         .hero-action-arrow { color: var(--accent-2); font-size: 1.05rem; }
+        .hero-shop {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            margin-bottom: 1.4rem;
+            color: var(--ink);
+            font-size: .95rem;
+            font-weight: 700;
+            text-decoration: underline;
+            text-decoration-color: var(--accent-2);
+            text-underline-offset: .3em;
+        }
+        .hero-shop:hover { text-decoration-thickness: 2px; }
         .hero-note { margin: 0 0 1.5rem; color: var(--muted); font-size: .84rem; font-weight: 700; letter-spacing: .08em; }
         .hero-tags { gap: .55rem; }
         .hero-tags span {
@@ -793,6 +806,7 @@
         .grid-card:focus-visible,
         .link-card:focus-visible,
         .hero-action:focus-visible,
+        .hero-shop:focus-visible,
         .btn:focus-visible,
         .header-nav a:focus-visible {
             outline: 3px solid rgba(180, 81, 63, .4);
@@ -895,6 +909,8 @@
                     <a href="#services" class="hero-action hero-action-primary">できることを見る <span class="hero-action-arrow">↓</span></a>
                     <a href="#contact" class="hero-action">相談する <span class="hero-action-arrow">↗</span></a>
                 </div>
+                <!-- 7日で27人が来るトップから、本を売るページへ直接行けるようにする -->
+                <a href="https://morune.store/#shop" target="_blank" rel="noopener" class="hero-shop">本・ミニCDは MORUNE のお店で買えます <span class="hero-action-arrow">→</span></a>
                 <p class="hero-note">WRITING / BOOKS / WORKSHOP / PRODUCT</p>
                 <div class="hero-tags">
                     <span>記事の執筆・編集</span>
